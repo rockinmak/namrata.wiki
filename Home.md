@@ -1,1 +1,1 @@
-Welcome to the namrata wiki!
+Namrata Home
